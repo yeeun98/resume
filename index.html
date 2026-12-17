@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>김예은 · 프론트엔드 개발자</title>
+<meta name="description" content="4년차 프론트엔드 개발자 김예은의 이력서. 사용자의 화면과 운영자의 화면을 함께 만듭니다.">
+<meta property="og:title" content="김예은 · 프론트엔드 개발자">
+<meta property="og:description" content="사용자의 화면과 운영자의 화면을 함께 만듭니다.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#2747A0">
+<link rel="preload" href="fonts/NeurimboGothic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/SUIT-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
+<style>
+@font-face{font-family:'SUIT';src:url(fonts/SUIT-Variable.woff2) format('woff2-variations'),url(fonts/SUIT-Variable.woff2) format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:'NeurimboGothic';src:url(fonts/NeurimboGothic.woff2) format('woff2');font-weight:400;font-display:swap}
+body{margin:0;background:#FAFAF7}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+a{color:inherit;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}a:hover{opacity:.75}
+p,h1,h2,h3,ul{margin:0}
+ul{list-style:none;padding:0;display:flex;flex-direction:column;gap:6px}
+li{position:relative;padding-left:16px}
+li::before{content:"";position:absolute;left:2px;top:0.72em;width:5px;height:5px;border-radius:50%;background:#2747A0}
+.grain{position:relative;isolation:isolate}
+.grain::before{content:"";position:absolute;inset:0;background-image:url(img/grain.svg);background-size:240px;opacity:0.09;pointer-events:none;z-index:-1}
+.grain::after{content:"";position:absolute;inset:0;background-image:url(img/paper.svg);background-size:600px;mix-blend-mode:multiply;opacity:0.55;pointer-events:none;z-index:-1}
+.wrap{max-width:1040px;margin:0 auto;padding-left:40px;padding-right:40px}
+.h1{font-size:clamp(48px,15vw,120px)!important}
+.h2{font-size:clamp(36px,6vw,56px)!important}
+@media (max-width:760px){
+.wrap{padding-left:20px;padding-right:20px}
+.tabs-in{padding-top:18px!important;padding-bottom:18px!important;font-size:15px!important}
+.tabs-links{gap:22px!important}
+.nav{padding:28px 0 18px!important;font-size:14px!important;gap:18px!important}
+.hero{padding:32px 0 64px!important;gap:28px!important}
+.intro{font-size:19px!important;line-height:1.5!important}
+.g2{grid-template-columns:minmax(0,1fr)!important;gap:20px!important}
+.h3big{font-size:24px!important}
+.sec{padding-top:48px!important;padding-bottom:48px!important}
+.sec-head{margin-bottom:32px!important}
+.sec-head p{text-align:left!important}
+.art{padding:0 0 48px!important}
+.lead{font-size:18px!important}
+.band{padding-top:48px!important;padding-bottom:72px!important}
+.foot-in{grid-template-columns:minmax(0,1fr)!important;row-gap:20px!important;padding-top:56px!important;padding-bottom:28px!important}
+.foot-links{font-size:18px!important;gap:10px 24px!important}
+.foot-in p{margin-top:40px!important}
+.stack{grid-template-columns:110px minmax(0,1fr)!important;font-size:15px!important}
+.more{grid-template-columns:minmax(0,1fr)!important;gap:4px!important;font-size:15px!important}
+.more dd{margin-bottom:14px!important}
+}
+main p,main ul,#activity p,#activity ul{max-width:40em}
+.tabs-links a{display:inline-flex;align-items:center;min-height:44px;padding:0 2px;color:#8A8A90;transition:color .25s}
+.tabs-links a.on{color:#2747A0}
+.tabs-links a:hover{opacity:1;color:#2747A0}
+.ext a::after{content:" ↗";font-size:.85em;opacity:.7}
+@media (max-width:760px){.h3big{font-size:24px!important}}
+.ar{font-family:Pretendard,sans-serif;margin:0 .1em}
+p,li,dd{text-wrap:pretty}
+.tabs{border-bottom:1px solid #E4E4DE}
+.tabs-links a{box-shadow:inset 0 -2px 0 transparent;transition:color .25s,box-shadow .25s}
+.tabs-links a.on{color:#2747A0;box-shadow:inset 0 -2px 0 #2747A0}
+.lead a{color:#2747A0}
+.ext a[href^="mailto"]::after{content:none}
+.ph{background:#FFF3B0;color:#5A4A00;padding:1px 6px;border-radius:3px}
+.kpi dt{font-size:13px;font-weight:600;color:#55555B;letter-spacing:0}
+.kpi dd{margin:0;font-size:30px;font-weight:700;letter-spacing:-0.03em;line-height:1.25}
+@media (max-width:760px){.h1{font-size:clamp(46px,15.9vw,72px)!important}.kpi{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px!important}.kpi>div{display:flex;flex-direction:column-reverse;justify-content:flex-end;gap:4px}.kpi dd{font-size:22px}.kpi dt{font-size:12px;line-height:1.35}}
+</style>
+</head>
+<body>
+<div style="background: #FAFAF7; color: #1C1C1E; font-family: 'SUIT', Pretendard, -apple-system, 'Apple SD Gothic Neo', sans-serif; font-size: 16px; font-weight: 400; line-height: 1.72; letter-spacing: -0.01em; word-break: keep-all">
+
+<header class="grain" style="background: #2747A0; color: #F7F7F3">
+<div class="wrap">
+<div class="nav ext" style="display: flex; justify-content: flex-end; align-items: center; flex-wrap: wrap; gap: 28px; padding: 44px 0 0; font-size: 15px; font-weight: 600; letter-spacing: -0.01em">
+<a href="mailto:dfeb23rd@gmail.com" style="text-decoration: none">Email</a>
+<a href="https://app.notion.com/p/yeeunfe/Frontend-Developer-1-393c7ecb83ac8072a1b2fb2f00026cec" style="text-decoration: none">포트폴리오</a>
+<a href="https://github.com/yeeun98" style="text-decoration: none">GitHub</a>
+</div>
+<div class="hero" style="padding: 56px 0 104px; display: flex; flex-direction: column; gap: 36px">
+<p style="font-size: 15px; font-weight: 600; letter-spacing: 0.02em; color: rgba(247, 247, 243, 0.82); margin-bottom: -8px">Frontend Developer · GOLFZON</p>
+<h1 class="h1" style="font-family: 'NeurimboGothic', Pretendard, sans-serif; font-size: 120px; font-weight: 400; line-height: 0.78; letter-spacing: -0.03em; color: #F6DE6B">안녕하세요,<br>김예은입니다.</h1>
+<p class="intro" style="font-size: 24px; font-weight: 350; line-height: 1.5; max-width: 780px; color: #FFFFFF; letter-spacing: -0.025em">4년째, 사용자의 화면과 운영자의 화면을 함께 만듭니다.<br>레거시 화면 약 160개를 옮기며 배웠습니다.<br>좋은 구조가 결국 가장 빠른 길이라는 걸요.<br>그래서 당장 빠른 것보다, 갈수록 빨라지는 방식을 고집합니다.</p>
+</div>
+</div>
+</header>
+
+<div class="tabs" style="position: sticky; top: 0; z-index: 10; background: #FAFAF7">
+<div class="wrap tabs-in" style="display: flex; justify-content: flex-start; align-items: center; gap: 16px; padding-top: 24px; padding-bottom: 24px; font-size: 15px; font-weight: 600; letter-spacing: -0.01em">
+<span class="tabs-links" style="display: flex; gap: 32px">
+<a href="#career" style="text-decoration: none">경력</a>
+<a href="#work" style="text-decoration: none">프로젝트</a>
+<a href="#stack" style="text-decoration: none">스택</a>
+<a href="#activity" style="text-decoration: none">활동</a>
+</span>
+</div>
+</div>
+
+<main class="wrap">
+
+<section id="career" class="g2 sec" style="display: grid; grid-template-columns: minmax(0, 35fr) minmax(0, 65fr); gap: 24px 56px; padding: 64px 0 72px">
+<div style="display: flex; flex-direction: column; gap: 40px">
+<h2 class="h2" style="font-family: 'NeurimboGothic', Pretendard, sans-serif; font-size: 56px; font-weight: 400; line-height: 1; letter-spacing: -0.02em">경력</h2>
+<dl class="kpi" style="margin: 0; display: flex; flex-direction: column; gap: 22px">
+<div><dt>레거시 화면 전환</dt><dd>약 160개</dd></div>
+<div><dt>공통 컴포넌트 사용 파일</dt><dd>128개</dd></div>
+<div><dt>Lighthouse 성능</dt><dd>88 <span class="ar">→</span> 98</dd></div>
+</dl>
+</div>
+<div style="display: flex; flex-direction: column; gap: 32px; padding-top: 4px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 4px 16px">
+<h3 style="font-size: 24px; font-weight: 700; letter-spacing: -0.02em">GOLFZON</h3>
+<p style="font-size: 14px; color: #55555B; letter-spacing: 0">Frontend Developer · 2023.01 — 현재</p>
+</div>
+<ul>
+<li>신규 웹 서비스 및 운영 플랫폼 개발</li>
+<li>레거시 서비스 마이그레이션 및 아키텍처 설계</li>
+<li>공통 컴포넌트 라이브러리 및 개발 환경 구축</li>
+<li>개발 자동화 워크플로우 및 테스트 검증 체계 구축</li>
+</ul>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 4px 16px">
+<h3 style="font-size: 24px; font-weight: 700; letter-spacing: -0.02em">Mobiles C&amp;C</h3>
+<p style="font-size: 14px; color: #55555B; letter-spacing: 0">개발 인턴 · 2020.08 — 2021.02</p>
+</div>
+<ul>
+<li>테스트 단말기 관리 웹앱 개발</li>
+</ul>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px; border-top: 1px solid #E4E4DE; padding-top: 28px">
+<p style="font-size: 13px; font-weight: 600; color: #55555B; letter-spacing: 0.02em">학력</p>
+<div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 4px 16px">
+<h3 style="font-size: 24px; font-weight: 700; letter-spacing: -0.02em">한신대학교</h3>
+<p style="font-size: 14px; color: #55555B; letter-spacing: 0">컴퓨터공학부 · 2017.03 — 2021.02</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="work" class="sec" style="padding: 72px 0 72px">
+<div class="sec-head" style="display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 16px; margin-bottom: 56px">
+<h2 class="h2" style="font-family: 'NeurimboGothic', Pretendard, sans-serif; font-size: 56px; font-weight: 400; line-height: 1; letter-spacing: -0.02em">프로젝트</h2>
+<p style="font-size: 14px; color: #55555B; letter-spacing: 0; text-align: right">GOLFZON · 2023.01 — 현재</p>
+</div>
+
+<article class="g2 art" style="display: grid; grid-template-columns: minmax(0, 35fr) minmax(0, 65fr); gap: 16px 56px; padding: 0 0 64px">
+<div>
+<h3 style="font-size: 30px; font-weight: 700; letter-spacing: -0.03em; line-height: 1.25" class="h3big">골프존 닷컴</h3>
+<p style="font-size: 14px; color: #55555B; letter-spacing: 0; margin-top: 6px">메인 웹 서비스 · 2026.04 — 2026.10 · QA 진행 중</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<p class="lead" style="font-size: 18px; font-weight: 600; letter-spacing: -0.02em; line-height: 1.5; color: #1C1C1E">Vue 2에서 Next.js로, 혼자 전환</p>
+<p>2023년 JSP에서 Vue 2로 옮길 때 핵심 화면의 약 70%를 구현했고, 3년간 운영하며 파악한 문제를 바탕으로 2026년 Next.js 전환을 단독으로 맡았습니다.</p>
+<ul>
+<li>11개 서비스 영역, 42개 페이지 설계·개발 전담</li>
+<li>Lighthouse 성능 88 <span class="ar">→</span> 98, 접근성 79 <span class="ar">→</span> 91, SEO 92 <span class="ar">→</span> 100</li>
+<li>기존 서비스 중단 없이 같은 도메인에서 병행 검증하는 배포 환경 구성 (폐쇄망 Jenkins, Docker Swarm)</li>
+</ul>
+<p style="font-size: 14px; color: #55555B; letter-spacing: 0">Next.js (App Router) · TypeScript · TanStack Query · Zustand</p>
+</div>
+</article>
+
+<article class="g2 art" style="display: grid; grid-template-columns: minmax(0, 35fr) minmax(0, 65fr); gap: 16px 56px; padding: 0 0 64px">
+<div>
+<h3 style="font-size: 30px; font-weight: 700; letter-spacing: -0.03em; line-height: 1.25" class="h3big">GPM 본사관리툴·SV 백오피스</h3>
+<p style="font-size: 14px; color: #55555B; letter-spacing: 0; margin-top: 6px">레거시 마이그레이션 · 2026.06 — 2026.12 · FE 2명</p>
+<p style="font-size: 14px; letter-spacing: 0; margin-top: 10px; color: #55555B">골프존파크 가맹점 운영 관리 시스템</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<p class="lead" style="font-size: 18px; font-weight: 600; letter-spacing: -0.02em; line-height: 1.5; color: #1C1C1E">약 160개 화면 전환, 그중 약 100개 직접 개발</p>
+<p>JSP 723개 파일을 BO 111개, SV 45개 화면으로 옮겼습니다. SV는 혼자 전환했습니다.</p>
+<ul>
+<li>AI 에이전트 마이그레이션 워크플로우를 동료와 구축하고, 테스트 시나리오와 검증 파이프라인은 직접 설계</li>
+<li>개인 작업 속도 하루 서브메뉴 1~2개 <span class="ar">→</span> 4~8개</li>
+<li>BO·SV가 함께 쓰는 TanStack Query 데이터 패키지 구축</li>
+</ul>
+<p style="font-size: 14px; color: #55555B; letter-spacing: 0">Vue 3 · TypeScript · TanStack Query · Vitest · Turborepo</p>
+</div>
+</article>
+
+<article class="g2 art" style="display: grid; grid-template-columns: minmax(0, 35fr) minmax(0, 65fr); gap: 16px 56px; padding: 0 0 64px">
+<div>
+<h3 style="font-size: 30px; font-weight: 700; letter-spacing: -0.03em; line-height: 1.25" class="h3big">GDR 가맹 서비스</h3>
+<p style="font-size: 14px; color: #55555B; letter-spacing: 0; margin-top: 6px">통합 백오피스 · 2025.03 — 2026.02 · FE 4명</p>
+<p style="font-size: 14px; letter-spacing: 0; margin-top: 10px; color: #55555B">골프존 스크린 골프 연습장 운영 관리 시스템</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<p class="lead" style="font-size: 18px; font-weight: 600; letter-spacing: -0.02em; line-height: 1.5; color: #1C1C1E">직접 만든 공통 컴포넌트, 128개 파일에서 사용</p>
+<p>본사·SV 사이트의 공통 개발 기반 설계를 주도하고, 계약·정산·결제 도메인을 맡았습니다.</p>
+<ul>
+<li>테이블 80곳, 모달 65곳, 필터 폼 61곳에서 사용</li>
+<li>API 응답 규격 정립과 신규 API 사전 검토 프로세스 주도</li>
+<li>외부 PG 결제 스크립트의 로드부터 해제까지 한 흐름으로 설계</li>
+</ul>
+<p style="font-size: 14px; color: #55555B; letter-spacing: 0">Vue 3 · TypeScript · TanStack Query · Pinia · Element Plus</p>
+</div>
+</article>
+
+<div class="g2" style="display: grid; grid-template-columns: minmax(0, 35fr) minmax(0, 65fr); gap: 16px 56px; padding-top: 8px">
+<div>
+<h3 style="font-size: 20px; font-weight: 700; letter-spacing: -0.02em">그 외 프로젝트</h3>
+<a href="https://app.notion.com/p/yeeunfe/Frontend-Developer-1-393c7ecb83ac8072a1b2fb2f00026cec" style="display: inline-block; margin-top: 8px; font-size: 15px; color: #2747A0; font-weight: 600">프로젝트 상세 보기</a>
+</div>
+<dl class="more" style="margin: 0; display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 18px 24px; font-size: 16px">
+<dt style="font-weight: 700">가맹 양수도 플랫폼<span style="display: block; font-size: 14px; font-weight: 400; color: #55555B; letter-spacing: 0; margin-top: 2px">2025.05 — 2025.12</span></dt><dd style="margin: 0">초기 세팅 담당. Suspense·ErrorBoundary로 섹션별 로딩·에러 분리, commitlint·Husky 도입</dd>
+<dt style="font-weight: 700">골프존 앱 웹뷰<span style="display: block; font-size: 14px; font-weight: 400; color: #55555B; letter-spacing: 0; margin-top: 2px">2024.02 — 2025.07</span></dt><dd style="margin: 0">iOS·Android 네이티브 브릿지 연동, 샵라이브 라이브 커머스와 숏폼 구현</dd>
+<dt style="font-weight: 700">디자인 시스템<span style="display: block; font-size: 14px; font-weight: 400; color: #55555B; letter-spacing: 0; margin-top: 2px">2025.01 — 2025.03</span></dt><dd style="margin: 0">골프존 앱 공통 UI 6종(Button 계열, Snackbar, Empty) 개발과 Storybook 문서화</dd>
+<dt style="font-weight: 700">운영 백오피스<span style="display: block; font-size: 14px; font-weight: 400; color: #55555B; letter-spacing: 0; margin-top: 2px">2023.08 — 2024.11</span></dt><dd style="margin: 0">광고·제휴, 대회, 정책 관리 메뉴 개발. 라이브러리 없이 Drag &amp; Drop 정렬 구현</dd>
+<dt style="font-weight: 700">GPM 점주 사이트<span style="display: block; font-size: 14px; font-weight: 400; color: #55555B; letter-spacing: 0; margin-top: 2px">2023.06 — 2023.12</span></dt><dd style="margin: 0">FE 3명 마이그레이션에서 디지털 사이니지, 소통위원회 등 8개 메뉴 담당</dd>
+</dl>
+</div>
+</section>
+
+<section id="stack" class="g2 sec" style="display: grid; grid-template-columns: minmax(0, 35fr) minmax(0, 65fr); gap: 24px 56px; padding: 72px 0 72px">
+<h2 class="h2" style="font-family: 'NeurimboGothic', Pretendard, sans-serif; font-size: 56px; font-weight: 400; line-height: 1; letter-spacing: -0.02em">스택</h2>
+<dl class="stack" style="margin: 0; display: grid; grid-template-columns: 160px minmax(0, 1fr); gap: 14px 24px; padding-top: 10px; font-size: 16px">
+<dt style="color: #55555B">Language</dt><dd style="margin: 0">TypeScript · JavaScript</dd>
+<dt style="color: #55555B">Framework</dt><dd style="margin: 0">Next.js (App Router) · React · Vue.js</dd>
+<dt style="color: #55555B">State / Data</dt><dd style="margin: 0">TanStack Query · Zustand · Pinia</dd>
+<dt style="color: #55555B">Styling / UI</dt><dd style="margin: 0">Tailwind CSS · SCSS · Element Plus</dd>
+<dt style="color: #55555B">Test / Docs</dt><dd style="margin: 0">Vitest · Storybook</dd>
+<dt style="color: #55555B">Tooling</dt><dd style="margin: 0">pnpm · Turborepo</dd>
+<dt style="color: #55555B">AI</dt><dd style="margin: 0">Claude Code</dd>
+</dl>
+</section>
+</main>
+
+<section id="activity">
+<div class="wrap g2 band" style="padding-top: 72px; padding-bottom: 104px; display: grid; grid-template-columns: minmax(0, 35fr) minmax(0, 65fr); gap: 24px 56px">
+<h2 class="h2" style="font-family: 'NeurimboGothic', Pretendard, sans-serif; font-size: 56px; font-weight: 400; line-height: 1; letter-spacing: -0.02em">활동</h2>
+<div style="display: flex; flex-direction: column; gap: 56px; padding-top: 6px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 4px 16px">
+<h3 style="font-size: 24px; font-weight: 700; letter-spacing: -0.02em">골프존파크 창업 시뮬레이터</h3>
+<p style="font-size: 14px; color: #55555B; letter-spacing: 0">사내 AX CHALLENGE · 2026.11</p>
+</div>
+<p style="font-size: 18px; font-weight: 600; letter-spacing: -0.02em; line-height: 1.5; color: #1C1C1E">1인 개발 · 참가 24명 중 최종 4위</p>
+<p>도면을 올리거나 평수만 고르면 룸 배치안을 자동으로 만들고, 3D 매장을 걸어 보며 초기 비용과 투자 회수 기간을 비교하는 시뮬레이터입니다.</p>
+<ul>
+<li>AI는 정해진 배치 명령만 내고, 규칙 엔진이 룸 겹침과 복도 연결을 다시 검사</li>
+<li>도면 인식은 Sonnet, 질문 분류는 Haiku, 설계 어시스턴트는 Opus로 역할 분리</li>
+<li>Vitest 자동 테스트 154개로 배치·비용 계산·이동 검증</li>
+</ul>
+<p style="font-size: 14px; color: #55555B; letter-spacing: 0">Next.js · React Three Fiber · Claude API · PostgreSQL</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 4px 16px">
+<h3 style="font-size: 24px; font-weight: 700; letter-spacing: -0.02em">카츠랭</h3>
+<p style="font-size: 14px; color: #55555B; letter-spacing: 0">사이드 프로젝트 · 2026.06 — 2026.07</p>
+</div>
+<p class="lead" style="font-size: 18px; font-weight: 600; letter-spacing: -0.02em; line-height: 1.5; color: #1C1C1E"><a href="https://www.katsurank.kr/">katsurank.kr</a> · 프론트엔드 전담</p>
+<p>서울 돈까스 맛집을 지도에서 찾고, 투표로 실시간 랭킹을 보는 서비스입니다. 백엔드 개발자 1명과 협업해 설계부터 배포까지 맡았습니다.</p>
+<ul>
+<li>SSE 랭킹 이벤트를 쿼리 캐시에 바로 반영하고, 3초 단위로 묶어 갱신</li>
+<li>미리보기 봇 요청만 엣지 함수로 보내 SPA에서도 가게별 공유 미리보기 구현</li>
+</ul>
+<p style="font-size: 14px; color: #55555B; letter-spacing: 0">React 19 · TypeScript · TanStack Query · Zustand · Vercel</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 4px 16px">
+<h3 style="font-size: 24px; font-weight: 700; letter-spacing: -0.02em">골프존 TECH ACADEMY</h3>
+<p style="font-size: 14px; color: #55555B; letter-spacing: 0">2022.07 — 2022.12</p>
+</div>
+<p style="font-size: 18px; font-weight: 600; letter-spacing: -0.02em; line-height: 1.5; color: #1C1C1E">20명 중 우수참가자 5명 선발 · 최종 입사</p>
+<p>6개월 풀스택 교육 과정입니다. 최종 프로젝트로 사무공간 예약·대여 플랫폼 RENCE를 3명이 함께 만들었습니다.</p>
+<p style="font-size: 14px; color: #55555B; letter-spacing: 0">Spring · Vue 2 · 카카오페이 결제</p>
+</div>
+</div>
+</div>
+</section>
+
+<footer id="contact" class="grain" style="background: #2747A0; color: #F7F7F3">
+<div class="wrap foot-in" style="display: grid; grid-template-columns: minmax(0, 35fr) minmax(0, 65fr); gap: 0 56px; align-items: last baseline; padding-top: 80px; padding-bottom: 32px">
+<h2 class="h2" style="font-family: 'NeurimboGothic', Pretendard, sans-serif; font-size: 56px; font-weight: 400; line-height: 1; letter-spacing: -0.02em; color: #F6DE6B">연락처</h2>
+<span class="ext foot-links" style="display: flex; flex-wrap: wrap; gap: 10px 32px; font-size: 20px; font-weight: 600; letter-spacing: -0.01em">
+<a href="mailto:dfeb23rd@gmail.com" style="text-decoration: none">Email</a>
+<a href="https://github.com/yeeun98" style="text-decoration: none">GitHub</a>
+<a href="https://velog.io/@qjspdl/posts" style="text-decoration: none">Blog</a>
+<a href="https://app.notion.com/p/yeeunfe/Frontend-Developer-1-393c7ecb83ac8072a1b2fb2f00026cec" style="text-decoration: none">포트폴리오</a>
+</span>
+<p style="grid-column: 1 / -1; margin-top: 64px; font-size: 13px; letter-spacing: 0; color: rgba(247, 247, 243, 0.6)">© 2026 YEEUN KIM</p>
+</div>
+</footer>
+</div>
+<script>
+{
+const setup=()=>{
+const links=[...document.querySelectorAll('.tabs-links a[href^="#"]')];
+if(!links.length) return false;
+const ids=links.map(a=>a.getAttribute('href').slice(1));
+const secs=ids.map(id=>document.getElementById(id)).filter(Boolean);
+const mark=()=>{let cur=null;for(const el of secs){if(el.getBoundingClientRect().top<=140)cur=el.id}for(const a of links)a.classList.toggle('on',a.getAttribute('href')==='#'+cur)};
+addEventListener('scroll',mark,{passive:true,capture:true});addEventListener('resize',mark);mark();return true};
+if(!setup()){const mo=new MutationObserver(()=>{if(setup())mo.disconnect()});mo.observe(document.documentElement,{childList:true,subtree:true})}
+}
+</script>
+</body>
+</html>
